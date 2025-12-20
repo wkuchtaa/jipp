@@ -20,9 +20,3 @@ output = string.format(name,age,city,interest)
 
 # Wydrukuj tekst wyjściowy
 print(output)
-
-What is your name?:  Mario
-Jaki masz wiek?:  92
-W jakim miescie mieszkasz?:  Los Santos
-Jakie masz zainteresowania?:  NBA
-Hi Mario, you are 92 years old. You live in Los Santos and you love NBA!
