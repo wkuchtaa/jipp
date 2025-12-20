@@ -15,4 +15,3 @@ x=z
 Wydrukuj wartość x za pomocą funkcji Pythona print()
 
 print(x)
-65
